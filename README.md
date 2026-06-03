@@ -8,7 +8,6 @@ A modern and responsive **Weather Website** built using **HTML, CSS, and JavaScr
 - 🌡️ Real-time temperature display
 - ☁️ Weather condition updates
 - 💧 Humidity information
-- 🌬️ Wind speed details
 - 📱 Responsive UI for desktop and mobile
 - ⚡ Fast and simple user experience
 
